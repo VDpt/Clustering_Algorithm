@@ -2,7 +2,4 @@
 __pycache__/
 *.py[cod]
 .DS_Store
-results/*.csv
-figures/*.png
-!results/.gitkeep
-!figures/.gitkeep
+
